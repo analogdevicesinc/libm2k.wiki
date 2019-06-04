@@ -8,9 +8,10 @@
 
 [libiio Wiki Page - build instructions](https://wiki.analog.com/resources/eval/user-guides/ad-fmcdaq2-ebz/software/linux/applications/libiio#download_libiio)
 
-**Build steps**
 
-    git clone https://gitlab.analog.com/Platformation/libm2k.git
+# libm2k
+
+    git clone https://github.com/analogdevicesinc/libm2k.git
     cd libm2k
     mkdir build
     cd build
