@@ -28,10 +28,10 @@
 ![](https://i.ibb.co/vPfgX7W/image-4.png)
 
 * Press the **Configure** button. Some of the parameters will be set to their correct value.
-* Browse the location where you extracted libiio and set IIO_LIBRARIES to **libiio/MS64/libiio.lib** and IIO_INCLUDE **libiio/MS64/libiio.lib**.
+* Browse the location where you extracted libiio and set IIO_LIBRARIES to **libiio/MS64/libiio.lib** and IIO_INCLUDE_DIRS **libiio/include**.
 
 * Press the **Configure** button again.
-* Set the PYTHON_EXECUTABLE to have the python install folder (Python37/python.exe).
+* Set the PYTHON_EXECUTABLE to have the python install folder (C:/Python37/python.exe).
 * Press the **Configure** button again.
 * Browse the location where you extracted SWIG and the SWIG_DIR to that location.
 * Press the **Configure** button again.
